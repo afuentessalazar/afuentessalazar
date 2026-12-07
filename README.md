@@ -16,4 +16,4 @@ Desarrollador orientado a la construccion de software transaccional y arquitectu
 *   **[K.A.R.E.N.](https://github.com/afuentessalazar/karen-financial-bot):** Bot financiero automatizado. Pipeline de datos construido en Python que integra Modelos de Lenguaje Grande (LLMs) con la API de Google Sheets para la categorizacion y el analisis de flujos de gastos.
 
 ---
-📫 **Contacto:** [agustin.fuentes.engineer@gmail.com](mailto:agustin.fuentes.engineer@gmail.com)
+📫 **Contacto:** [agustin.fuentes.engineer@gmail.com](mailto:agustin.bayern@gmail.com)
